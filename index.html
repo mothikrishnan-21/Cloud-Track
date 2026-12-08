@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CloudTrack - a simple cloud deployment project.">
+  <title>CloudTrack | Cloud Deployment Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">C</span> CloudTrack</a>
+    <span class="status"><span class="dot"></span> Demo environment</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">CLOUD PROJECT · WEEK 1–4</p>
+      <h1>One project.<br><span>Four cloud skills.</span></h1>
+      <p class="intro">A lightweight web app to demonstrate cloud hosting, version control, containerization, and automated testing.</p>
+      <div class="actions">
+        <a class="button primary" href="#modules">Explore project</a>
+        <a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </section>
+
+    <section class="summary" aria-label="Project status">
+      <article class="metric"><span class="metric-label">Project</span><strong>CloudTrack</strong><span class="metric-note">Learning deployment</span></article>
+      <article class="metric"><span class="metric-label">Architecture</span><strong>Web app</strong><span class="metric-note">Static frontend</span></article>
+      <article class="metric"><span class="metric-label">Pipeline</span><strong id="pipeline-status">Not run yet</strong><span class="metric-note">GitHub Actions demo</span></article>
+    </section>
+
+    <section id="modules" class="modules">
+      <div class="section-heading">
+        <div><p class="eyebrow">LEARNING ROADMAP</p><h2>Four practical modules</h2></div>
+        <p class="section-note">Track each stage as you complete it.</p>
+      </div>
+      <div class="module-grid">
+        <article class="module-card"><span class="number">01</span><h3>AWS deployment</h3><p>Host the website on an EC2 instance, use S3 for object storage, and apply IAM permissions safely.</p><span class="tag">EC2 · S3 · IAM</span></article>
+        <article class="module-card"><span class="number">02</span><h3>Git & GitHub</h3><p>Track changes, work with branches, merge updates, and document a pull request workflow.</p><span class="tag">Git · Branches · PRs</span></article>
+        <article class="module-card"><span class="number">03</span><h3>Docker</h3><p>Build a custom image, run a container, and practise port mapping and persistent volumes.</p><span class="tag">Image · Container · Compose</span></article>
+        <article class="module-card"><span class="number">04</span><h3>GitHub Actions</h3><p>Run an automated validation workflow whenever code is pushed to the repository.</p><span class="tag">CI · YAML · Workflow</span></article>
+      </div>
+    </section>
+
+    <section class="note">
+      <div class="note-icon">✓</div>
+      <div><h2>Built for hands-on learning</h2><p>This project is intentionally small so the focus stays on the cloud tools and deployment workflow.</p></div>
+    </section>
+  </main>
+
+  <footer><span>CloudTrack</span><span>Built as a cloud computing practice project</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
